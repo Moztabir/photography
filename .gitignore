@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.CR2
+*.CR3
+*.RAW
+*.DNG
